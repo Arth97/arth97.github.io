@@ -18,36 +18,28 @@ export const dict = {
 		about: {
 			title: 'Sobre Mí',
 			p1: 'Mi interés por la programación comenzó en bachillerato, me enganchó el reto de resolver problemas como si fueran acertijos. Desde entonces me he enfocado en el desarrollo de aplicaciones tanto del lado del cliente como del servidor.',
-			p2: 'Durante mi formación universitaria, profundicé en lenguajes como Java, JavaScript y C#. Profesionalmente, he trabajado principalmente con Angular en el frontend y con C#, Python y Node.js en el backend.',
-			p3: 'Mi stack de preferencia en proyectos personales es React/Node.js. Me considero una persona persistente y curiosa. Incluso cuando no estoy trabajando, procuro seguir practicando siempre que puedo, aunque sea un poco. Cada pequeño avance es mejor que quedarse quieto.'
+			p2: 'Durante mi experiencia profesional he trabajado como desarrollador Full Stack en productos SaaS, principalmente con Angular en el frontend y con Python, C#/.NET y Node.js en el backend. También he desarrollado APIs REST, trabajado con bases de datos SQL y MongoDB, arquitecturas de microservicios y procesos de CI/CD.',
+			p3: 'Actualmente estoy cursando un Programa Avanzado en DevOps y Cloud, ampliando mis conocimientos en Docker, Kubernetes, cloud computing, CI/CD e infraestructura como código. Mi objetivo es comprender cada vez mejor el ciclo completo del software, desde el desarrollo hasta el despliegue y la operación de aplicaciones.'
 		},
 		experience: {
 			title: 'Experiencia',
 			thewiseseeker: {
-				summary: 'Full Stack Developer en plataforma de evaluación de talento basada en inteligencia artificial.',
+				summary: 'Plataforma impulsada por IA para la evaluación de talento y la toma de decisiones de contratación basadas en datos.',
 				bullets: [
-					'Desarrollo y mantenimiento de funcionalidades frontend en Angular dentro de una arquitectura de microfrontends, utilizando NgXs para la gestión de estado.',
-					'Diseño y desarrollo de APIs REST y gRPC utilizando Python (FastAPI, SQLAlchemy, Pydantic).',
-					'Refactorización y evolución de microservicios backend desarrollados en Python, aplicando buenas prácticas de diseño y separación de responsabilidades.',
-					'Optimización de consultas y acceso a datos en MongoDB y SQL mediante SQLAlchemy, garantizando consistencia en la comunicación entre servicios.',
-					'Reducción de deuda técnica mediante reorganización de componentes, mejora de cobertura de pruebas y resolución estructurada de incidencias.',
-					'Implementación de pruebas unitarias con Jest y documentación interactiva de componentes con Storybook.',
-					'Implementación y mantenimiento de pipelines de CI/CD mediante GitHub Actions para automatizar testing y despliegues.',
+					'Desarrollo de la plataforma en Angular, integrando módulos en una arquitectura de microfrontends y gestión de estado con NgXs.',
+					'Diseño y desarrollo de APIs REST y gRPC con Python (FastAPI, SQLAlchemy, Pydantic), refactorizando microservicios backend y optimizando el acceso a datos en MongoDB y SQL.',
+					'Mejora continua del producto mediante la refactorización de componentes para facilitar su mantenimiento, pruebas automatizadas con Jest y documentación y testing de componentes con Storybook.',
+					'Implementación y mantenimiento de pipelines de CI/CD con GitHub Actions para automatizar testing y despliegues.',
 				],
 			},
 			mojito360: {
-				summary: 'Full Stack Developer en plataforma SaaS de visibilidad logística para seguimiento en tiempo real y optimización de operaciones de transporte.',
+				summary: 'Plataforma SaaS para la visibilidad logística que centraliza el seguimiento en tiempo real de envíos internacionales, la gestión documental y el análisis de datos para optimizar las operaciones de transporte.',
 				bullets: [
-					'Participación en el diseño de la arquitectura del sistema siguiendo principios de Clean Architecture y separación de responsabilidades entre frontend y backend.',
-					'Desarrollo y mantenimiento del frontend en Angular, aplicando una arquitectura modular basada en separación por capas (UI, servicios y lógica de dominio).',
-					'Implementación de gestión de estado con NgRx (Redux pattern), estructurando flujos asíncronos y mejorando la previsibilidad de la aplicación.',
-					'Diseño de un patrón Pub/Sub basado en RxJS (BehaviorSubject), migrando de NgRx y reduciendo boilerplate y complejidad en módulos de menor criticidad.',
-					'Optimización del manejo de estado y suscripciones en RxJS, aplicando cancelación adecuada y control del ciclo de vida de los componentes para prevenir race conditions y bloqueos de UI.',
-					'Refactorización de componentes siguiendo principios SOLID para mejorar la mantenibilidad y escalabilidad del frontend.',
-					'Desarrollo de APIs REST en C# (.NET) con OpenAPI (Swagger), realizando consultas a la base de datos mediante LINQ sobre Azure SQL.',
-					'Implementación de Azure Functions como parte del backend serverless gestionando procesos asíncronos y eventos.',
-					'Automatización de pipelines CI/CD en Azure DevOps, incluyendo ejecución de pruebas y despliegues controlados por entorno.',
-					'Implementación de pruebas end-to-end con Cypress y pruebas unitarias con Jest integradas en el flujo de desarrollo.',
+					'Desarrollo de funcionalidades de principio a fin, incluyendo frontend, APIs y base de datos, en una plataforma SaaS en producción.',
+					'Desarrollo del frontend de la plataforma en Angular, construyendo una arquitectura modular por capas de interfaz, servicios y lógica de dominio que facilitó el mantenimiento y la escalabilidad de la aplicación.',
+					'Gestión de estado con NgRx, siguiendo el patrón Redux, y RxJS. Simplificación de los módulos menos críticos con BehaviorSubject y mejora de la estabilidad de la aplicación mediante el control de suscripciones y la refactorización de componentes con principios SOLID.',
+					'Desarrollo de APIs REST en C# (.NET) con OpenAPI (Swagger) y Azure Functions serverless, consultando Azure SQL mediante LINQ.',
+					'Despliegue mediante CI/CD con Azure Pipelines y pruebas end-to-end con Cypress y unitarias con Jest.',
 				],
 			},
 			shop2front: {
@@ -151,36 +143,28 @@ export const dict = {
 		about: {
 			title: 'About Me',
 			p1: 'My interest in programming started in high school; I got hooked by the challenge of solving problems like puzzles. Since then, I have focused on building applications both on the client and server sides.',
-			p2: 'During my university studies, I deepened in languages like Java, JavaScript and C#. Professionally, I have mainly worked with Angular on the frontend and with C#, Python and Node.js on the backend.',
-			p3: 'My preferred stack for personal projects is React/Node.js. I consider myself persistent and curious. Even when I am not working, I try to keep practicing whenever I can, even just a little. Every small step is better than standing still.'
+			p2: 'Throughout my professional experience, I have worked as a Full Stack developer on SaaS products, mainly with Angular on the frontend and Python, C#/.NET and Node.js on the backend. I have also developed REST APIs, worked with SQL and MongoDB databases, microservice architectures and CI/CD processes.',
+			p3: 'I am currently pursuing an Advanced Program in DevOps and Cloud, expanding my knowledge of Docker, Kubernetes, cloud computing, CI/CD and infrastructure as code. My goal is to gain an increasingly thorough understanding of the complete software lifecycle, from development to deployment and application operations.'
 		},
 		experience: {
 			title: 'Experience',
 			thewiseseeker: {
-				summary: 'Full Stack Developer in an AI-powered talent assessment and hiring decision platform.',
+				summary: 'AI-powered platform for talent assessment and data-driven hiring decisions.',
 				bullets: [
-					'Developed and maintained frontend features in Angular within a microfrontends architecture, using NgXs for state management.',
-					'Designed and developed REST and gRPC APIs using Python (FastAPI, SQLAlchemy, Pydantic).',
-					'Refactored and evolved backend microservices built with Python, applying good design practices and clear separation of concerns.',
-					'Optimized data access and queries in MongoDB and SQL through SQLAlchemy, ensuring consistency in communication between services.',
-					'Reduced technical debt by reorganizing components, improving test coverage and systematically resolving incidents.',
-					'Implemented unit tests with Jest and interactive component documentation with Storybook.',
+					'Developed the platform in Angular, integrating modules within a microfrontends architecture and using NgXs for state management.',
+					'Designed and developed REST and gRPC APIs with Python (FastAPI, SQLAlchemy, Pydantic), refactoring backend microservices and optimizing data access in MongoDB and SQL.',
+					'Continuously improved the product by refactoring components for maintainability, adding automated tests with Jest, and documenting and testing components with Storybook.',
 					'Implemented and maintained CI/CD pipelines with GitHub Actions to automate testing and deployments.',
 				],
 			},
 			mojito360:{
-				summary: 'Full Stack Developer in a SaaS logistics visibility platform for real-time tracking and transport operations optimization.',
+				summary: 'SaaS logistics visibility platform centralizing real-time international shipment tracking, document management and data analysis to optimize transport operations.',
 				bullets: [
-					'Contributed to the system architecture design following Clean Architecture principles and clear separation of responsibilities between frontend and backend.',
-					'Developed and maintained the frontend in Angular, applying a modular architecture with layered separation (UI, services and domain logic).',
-					'Implemented state management with NgRx (Redux pattern), structuring asynchronous flows and improving application predictability.',
-					'Designed a Pub/Sub pattern based on RxJS (BehaviorSubject), migrating away from NgRx to reduce boilerplate and complexity in less critical modules.',
-					'Optimized state handling and RxJS subscriptions by applying proper cancellation and component lifecycle control to prevent race conditions and UI freezes.',
-					'Refactored components following SOLID principles to improve frontend maintainability and scalability.',
-					'Developed REST APIs in C# (.NET) with OpenAPI (Swagger), querying Azure SQL databases using LINQ.',
-					'Implemented Azure Functions as part of the serverless backend to handle asynchronous processes and events.',
-					'Automated CI/CD pipelines in Azure DevOps, including test runs and environment-based controlled deployments.',
-					'Implemented end-to-end tests with Cypress and unit tests with Jest integrated into the development workflow.',
+					'Developed end-to-end features including frontend, APIs and database work for a production SaaS platform.',
+					'Developed the platform frontend in Angular, building a modular layered architecture for interface, services and domain logic that improved maintainability and scalability.',
+					'Managed state with NgRx following the Redux pattern and RxJS. Simplified less critical modules with BehaviorSubject and improved application stability by controlling subscriptions and refactoring components with SOLID principles.',
+					'Developed REST APIs in C# (.NET) with OpenAPI (Swagger) and serverless Azure Functions, querying Azure SQL with LINQ.',
+					'Deployed through CI/CD with Azure Pipelines and implemented end-to-end tests with Cypress and unit tests with Jest.',
 				],
 			},
 			shop2front: {
