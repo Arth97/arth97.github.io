@@ -10,8 +10,8 @@ export const dict = {
 		},
 		hero: {
 			titlePrefix: 'Hola, soy ',
-			d1: 'Soy desarrollador con pasión por crear soluciones limpias y escalables.',
-			d2: 'Me interesa especialmente el diseño de patrones y arquitecturas que aporten claridad y eficiencia al desarrollo de software.',
+			d1: 'Desarrollador Full Stack con experiencia en productos SaaS y aplicaciones en producción.',
+			d2: 'Trabajo con Angular, Python, JavaScript/TypeScript y C#/.NET, y actualmente amplío mi formación en DevOps y Cloud con especial interés en CI/CD, automatización e infraestructura.',
 			ctaProjects: 'Ver Proyectos',
 			ctaContact: 'Contáctame'
 		},
@@ -135,8 +135,8 @@ export const dict = {
 		},
 		hero: {
 			titlePrefix: 'Hi, I am ',
-			d1: 'I am a developer passionate about building clean and scalable solutions.',
-			d2: 'I am especially interested in patterns and architectures that bring clarity and efficiency to software development.',
+			d1: 'Full Stack Developer with experience in SaaS products and production applications.',
+			d2: 'I work with Angular, Python, JavaScript/TypeScript and C#/.NET, while currently expanding my DevOps and Cloud knowledge with a focus on CI/CD, automation and infrastructure.',
 			ctaProjects: 'View Projects',
 			ctaContact: 'Contact Me'
 		},
